@@ -1,0 +1,41 @@
+<html>
+<head>
+</head>
+<body>
+
+<input type="number" id="num1">
+<input type="number" id="num2">
+
+<br><br>
+
+<button onclick="nemeh()">+</button>
+<button onclick="hasah()">-</button>
+<button onclick="urjih()">*</button>
+<button onclick="huvaah()">/</button>
+
+<p id="g"></p>
+
+<script>
+function nemeh(){
+    document.getElementById("g").innerHTML =
+    Number(num1.value) + Number(num2.value);
+}
+
+function hasah(){
+    document.getElementById("g").innerHTML =
+    Number(num1.value) - Number(num2.value);
+}
+
+function urjih(){
+    document.getElementById("g").innerHTML =
+    Number(num1.value) * Number(num2.value);
+}
+
+function huvaah(){
+    document.getElementById("g").innerHTML =
+    Number(num1.value) / Number(num2.value);
+}
+</script>
+
+</body>
+</html>

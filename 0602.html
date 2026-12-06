@@ -1,0 +1,23 @@
+        <html>
+        <head>
+        </head>
+        <body>
+        <input type="number" id="stu1"/><br>
+        <input type="number" id="stu2"/><br>
+        <input type="number" id="stu3"/><br>
+        <input type="number" id="stu4"/><br>
+        <button onclick="dun()">dun</button>
+        <p id="result"></p>
+        <script>
+        function dun(){
+        var x,y,e,m,z;
+        x=document.getElementById("stu1").value;
+        y=document.getElementById("stu2").value;
+        e=document.getElementById("stu3").value;
+        m=document.getElementById("stu4").value;
+        z=(Number(x)+Number(y)+Number(e)+Number(m)) / 4;
+        document.getElementById("result").innerHTML=z;
+}
+        </script>
+        </body>
+        </html>
