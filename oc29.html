@@ -1,0 +1,54 @@
+<html>
+<body>
+
+<input type="number" id="n" placeholder="First number">
+<input type="number" id="m" placeholder="Second number">
+
+<button onclick="show()">Show Even Numbers</button>
+<button onclick="smallest()">Smallest Digit</button>
+
+<p id="out"></p>
+
+<script>
+function show() {
+    let n = Number(document.getElementById("n").value);
+    let m = Number(document.getElementById("m").value);
+    let s = "";
+
+    for (let i = n; i <= m; i++) {
+        if (i % 2 == 0) {
+            s += i + " ";
+        }
+    }
+
+    document.getElementById("out").innerHTML = s;
+}
+
+function smallest() {
+    let n = Number(document.getElementById("n").value);
+    let m = Number(document.getElementById("m").value);
+    let min = 9;
+    let found = false;
+
+    for (let i = n; i <= m; i++) {
+        if (i % 2 == 0) {
+            let digits = String(i);
+
+            for (let j = 0; j < digits.length; j++) {
+                let d = Number(digits[j]);
+
+                if (d < min) {
+                    min = d;
+                }
+                found = true;
+            }
+        }
+    }
+
+    document.getElementById("out").innerHTML =
+        found ? min : "No even numbers";
+}
+</script>
+
+</body>
+</html>
